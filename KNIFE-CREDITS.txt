@@ -1,0 +1,20 @@
+Knife of Evil [OUTDATED TEXTURES] — donelexe (https://sketchfab.com/donelexe)
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+https://sketchfab.com/3d-models/knife-of-evil-outdated-textures-69440d9d045a41d48df0ce48c643045d
+
+Limblood Sword — Sirolalo (https://sketchfab.com/Sirolalo)
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+https://sketchfab.com/3d-models/limblood-sword-8f4fbd975bd64f2bb323ff6559d5458f
+
+Fruity Sword — Zaxel (https://sketchfab.com/zaxel)
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+https://sketchfab.com/3d-models/fruity-sword-0db42e43c0fb4fe7a917513ae23266e1
+
+Golden Dagger — Tarik Takasu (https://sketchfab.com/tarik_takasu)
+CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+https://sketchfab.com/3d-models/golden-dagger-ee28cf0f84fe4fad9c1d8f4b11e998a7
+
+Bloody Rose Sword | FREE — nodgerty𓅂 (https://sketchfab.com/nodgert111)
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+https://sketchfab.com/3d-models/bloody-rose-sword-free-4bba1db2138b473084a041564065013f
+Converted from the supplied GLBs for local rendering. Meshes aligned and grouped by material, textures baked and resized, one copy used from the Golden Dagger pair.
